@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Joy Chiepaka — Content Writer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff; --surface:#e9ede9; --surface2:#f7f9f7; --ink:#1C1C1C; --muted:#435146; --line:#ccd6cd;
+  --gold:#4A6958; --gold-strong:#1B2922; --black:#1B2922; --black-text:#f0f4f0; --black-muted:#b9c8bc;
+  --chip:#e3eae4; --reader:#f7f9f7; --focus:#4A6958; --header-accent:#a9c8b4;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#1C1C1C; --surface:#1B2922; --surface2:#232a26; --ink:#edf2ed; --muted:#a9bbae; --line:#435146; --gold:#8fb49c; --gold-strong:#a8c6b2; --black:#0f1a14; --black-text:#edf2ed; --black-muted:#a9bbae; --chip:#1B2922; --reader:#1e1e1e; --focus:#8fb49c; --header-accent:#a9c8b4; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6;font-size:16px}
+a{color:var(--gold-strong)}
+button,input{font:inherit}
+button,[role="button"]{min-height:44px}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+/* Intro band — deep forest green #1B2922 with sage accent */
+.intro-band{background:var(--black);color:var(--black-text);padding:34px 0 30px}
+.intro-grid{display:grid;grid-template-columns:1fr;gap:26px;max-width:760px}
+.monogram{width:58px;height:58px;border:1.5px solid var(--header-accent);color:var(--header-accent);display:grid;place-items:center;font-family:"Lora",Georgia,serif;font-weight:700;font-size:24px;letter-spacing:.06em;margin-bottom:18px}
+h1{font-family:"Lora",Georgia,serif;font-size:clamp(2.1rem,5vw,3.2rem);line-height:1.05;margin:0 0 6px;font-weight:700}
+.role{font-size:1.08rem;color:var(--header-accent);font-weight:700;margin:0 0 4px}
+.loc{color:var(--black-muted);margin:0 0 16px;font-size:.98rem}
+.headline{font-family:"Lora",Georgia,serif;font-style:italic;font-size:1.22rem;line-height:1.45;margin:0 0 14px;color:var(--black-text)}
+.about{color:#dce6dd;max-width:56ch;margin:0 0 18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+.chips li{background:rgba(255,255,255,.08);border:1px solid rgba(169,200,180,.55);color:var(--black-text);padding:7px 12px;border-radius:999px;font-size:.88rem;font-weight:500}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:700;border:1px solid transparent;cursor:pointer;transition:background-color .25s ease,color .25s ease,border-color .25s ease}
+.btn-gold{background:#4A6958;color:#fff}
+.btn-gold:hover{background:#1B2922;color:#fff}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--gold)}
+/* Sections */
+section.block{padding:34px 0 8px}
+.kicker{font-size:.8rem;letter-spacing:.13em;text-transform:uppercase;color:var(--gold-strong);font-weight:700;margin:0 0 6px}
+h2.sec{font-family:"Lora",Georgia,serif;font-size:clamp(1.6rem,3.4vw,2.1rem);margin:0 0 8px;line-height:1.2}
+.lede{color:var(--muted);max-width:68ch;margin:0 0 22px}
+/* About Me */
+.about-card{background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:22px}
+.about-layout{display:flex;flex-direction:column;gap:20px}
+.headshot{width:150px;height:150px;border-radius:50%;object-fit:cover;object-position:50% 25%;border:3px solid var(--gold);flex:none}
+.about-text{min-width:0}
+@media(min-width:640px){.about-layout{flex-direction:row;gap:24px}.headshot{width:168px;height:168px}}
+.about-card p{max-width:68ch;margin:0 0 14px}
+.about-card p:last-of-type{margin-bottom:0}
+.about-actions{margin-top:20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn-cv{font-size:1rem;padding:12px 22px;min-height:50px}
+/* Sample cards */
+.sample{background:var(--surface2);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:22px;transition:transform .3s ease,box-shadow .3s ease}
+@media(hover:hover) and (pointer:fine){.sample:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(27,41,34,.12)}}
+.sample-top{display:grid;grid-template-columns:1fr}
+@media(min-width:760px){.sample-top{grid-template-columns:340px 1fr}}
+.sample-top img{width:100%;height:210px;object-fit:cover}
+@media(min-width:760px){.sample-top img{height:100%;min-height:250px}}
+/* Sample 01 — five-product cover strip on white: Disaar and Creighton's kept, middle three are the new product photos */
+#sample-1 .sample-top{grid-template-columns:1fr}
+.cover-strip{display:flex;align-items:flex-end;gap:8px;background:#fff;padding:16px 14px 6px}
+#sample-1 .cover-strip img{flex:1 1 0;min-width:0;width:auto;height:170px;min-height:0;object-fit:contain;background:#fff;padding:0}
+@media(min-width:760px){.cover-strip{gap:14px;padding:20px 20px 8px}#sample-1 .cover-strip img{height:250px}}
+.product-caption{margin:0;padding:2px 20px 0;font-size:.86rem;color:var(--muted);text-align:center}
+.product-caption strong{color:var(--ink)}
+.sample-body{padding:20px 20px 18px}
+.sample-no{font-size:.8rem;font-weight:700;letter-spacing:.1em;color:var(--gold-strong);text-transform:uppercase;margin:0 0 6px}
+.sample-body h3{font-family:"Lora",Georgia,serif;font-size:1.42rem;line-height:1.25;margin:0 0 8px}
+.shows{font-weight:700;margin:0 0 8px}
+.shows em{font-weight:400;color:var(--muted);font-style:normal}
+.excerpt{color:var(--muted);margin:0 0 12px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:.88rem;color:var(--muted);margin:0 0 16px;padding:0;list-style:none}
+.meta li::before{content:"• ";color:var(--gold)}
+.meta li:first-child::before{content:""}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.linkbox{margin-top:16px;border-top:1px dashed var(--line);padding-top:14px}
+.linkbox label{display:block;font-weight:700;font-size:.92rem;margin-bottom:6px}
+.linkbox p{margin:0 0 8px;color:var(--muted);font-size:.9rem}
+.linkrow{display:flex;flex-wrap:wrap;gap:8px}
+.linkrow input{flex:1 1 220px;min-height:46px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.linkrow input:focus{outline:2px solid var(--focus);outline-offset:1px}
+.openlink{display:none}
+.openlink.show{display:inline-flex}
+.status{font-size:.9rem;margin-top:8px;min-height:1.3em;color:var(--gold-strong);font-weight:600}
+/* Reader */
+.reader{display:none;border-top:1px solid var(--line);background:var(--reader);padding:24px 20px 10px}
+.reader.open{display:block}
+.reader-inner{max-width:720px;margin:0 auto}
+.reader .meta-desc{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 14px;font-size:.92rem;color:var(--muted);margin-bottom:18px}
+.reader .meta-desc strong{color:var(--ink)}
+.reader h4{font-family:"Lora",Georgia,serif;font-size:1.55rem;line-height:1.25;margin:0 0 14px}
+.reader h5{font-family:"Lora",Georgia,serif;font-size:1.18rem;margin:22px 0 8px;line-height:1.3}
+.reader h6{font-size:1rem;margin:18px 0 6px}
+.reader p{margin:0 0 12px}
+.reader ul,.reader ol{margin:0 0 14px;padding-left:22px}
+.reader li{margin-bottom:6px}
+.reader blockquote{margin:14px 0;padding:4px 0 4px 16px;border-left:3px solid var(--gold);font-style:italic;color:var(--muted)}
+.reader .note{font-size:.9rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:12px;margin-top:18px}
+/* Services / experience */
+.two{display:grid;grid-template-columns:1fr;gap:18px}
+@media(min-width:760px){.two{grid-template-columns:1fr 1fr}}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}
+.panel h3{font-family:"Lora",Georgia,serif;margin:0 0 12px;font-size:1.2rem}
+.panel ul{margin:0;padding-left:20px}
+.panel li{margin-bottom:8px}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{padding:10px 0;border-bottom:1px dashed var(--line)}
+.timeline li:last-child{border-bottom:none}
+.timeline strong{display:block}
+.timeline span{color:var(--muted);font-size:.92rem}
+footer{margin-top:36px;background:var(--black);color:var(--black-text);padding:28px 0 34px}
+footer p{margin:0 0 10px;color:#dce6dd;max-width:62ch}
+footer a{color:var(--header-accent)}
+.footer-actions{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin-top:16px}
+.footer-link{font-weight:700;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.footer-link:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+/* Subtle scroll reveal — gentle fade + small rise, nothing bouncy.
+   A one-shot animation runs when a section scrolls into view; elements are
+   never held invisible, so every control stays reachable. */
+.reveal.animate{animation:revealFade .65s ease backwards}
+@keyframes revealFade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .reveal{animation:none !important}
+  .sample,.btn{transition:none !important}
+  .sample:hover{transform:none !important;box-shadow:none !important}
+}
+
+/* --- Rebuilt layout: hero / resume / skills (Olajide-style structure, Joy's colours) --- */
+.intro-band{padding:44px 0 40px}
+.hero-grid{max-width:760px}
+.hero-eyebrow{color:var(--black-muted);margin:0 0 10px;font-size:.98rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:4px}
+.btn-outline{background:transparent;color:var(--black-text);border-color:var(--header-accent)}
+.btn-outline:hover{background:rgba(255,255,255,.12);color:var(--black-text)}
+.about-two{align-items:start}
+.resume-block{margin:0 0 26px}
+.resume-block:last-child{margin-bottom:0}
+.resume-block>h3{font-family:"Lora",Georgia,serif;font-size:1.28rem;margin:0 0 10px;padding-bottom:8px;border-bottom:2px solid var(--gold)}
+.resume-block p{max-width:68ch;margin:0 0 10px}
+.resume-block p:last-child{margin-bottom:0}
+.edu-line strong{display:block;font-size:1.05rem}
+.edu-line span{color:var(--muted)}
+.skill-tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.skill-tags li{background:var(--chip);border:1px solid var(--line);color:var(--ink);padding:7px 13px;border-radius:999px;font-size:.9rem;font-weight:500}
+
+/* --- Alaina-style arrangement: what she does first, then services, intro, samples --- */
+.offer{font-family:"Lora",Georgia,serif;font-weight:600;font-size:clamp(1.7rem,4.2vw,2.55rem);line-height:1.2;margin:0 0 20px;color:var(--black-text);max-width:24ch}
+.hero-name{font-size:clamp(1.45rem,3vw,1.95rem);margin:0 0 4px}
+.services-grid{display:grid;grid-template-columns:1fr;gap:16px;margin-bottom:6px}
+@media(min-width:640px){.services-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1020px){.services-grid{grid-template-columns:repeat(4,1fr)}}
+.service-card{background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:20px}
+.service-card h3{font-family:"Lora",Georgia,serif;font-size:1.15rem;margin:0 0 8px;line-height:1.3}
+.service-card p{margin:0;color:var(--muted);font-size:.95rem}
+.samples-head{text-align:center}
+.samples-head .lede{margin-left:auto;margin-right:auto}
+.footer-h{font-family:"Lora",Georgia,serif;font-size:clamp(1.5rem,3vw,1.9rem);line-height:1.2;margin:0 0 10px;color:var(--black-text)}
+</style>
+</head>
+<body>
+
+<header class="intro-band">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="offer">I write clear, simple SEO blog articles that answer the questions real buyers are searching for.</p>
+      <h1 class="hero-name">Hi, I’m Joy.</h1>
+      <p class="role">Content Writer</p>
+      <p class="hero-eyebrow">Port Harcourt, Rivers State, Nigeria · Fully remote</p>
+      <p class="headline">“Helping brands create content that connects &amp; converts.”</p>
+      <p class="about">Every post is built with proper headings, keywords and a meta description, so it is easy to find on Google and easy to read to the end.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#samples">Explore My Samples</a>
+        <a class="btn btn-outline" href="assets/joy-chiepaka-cv.docx" download="joy-chiepaka-cv.docx">Download CV</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="block reveal" id="services" aria-labelledby="services-h">
+    <p class="kicker">Services</p>
+    <h2 class="sec" id="services-h">What I can write for you</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>SEO blog articles</h3>
+        <p>Built around a real search question, with keyword, headings and meta description.</p>
+      </div>
+      <div class="service-card">
+        <h3>Website copy</h3>
+        <p>Clear pages that explain what you offer and why a buyer should trust you.</p>
+      </div>
+      <div class="service-card">
+        <h3>How-to guides &amp; checklists</h3>
+        <p>Step-by-step content readers can follow and share.</p>
+      </div>
+      <div class="service-card">
+        <h3>Trust &amp; explainer content</h3>
+        <p>Researched pieces that answer “is this legit?” and “how does this work?”</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block reveal" id="about" aria-labelledby="about-h">
+    <p class="kicker">About</p>
+    <h2 class="sec" id="about-h">About Me</h2>
+    <div class="about-card">
+      <div class="about-layout">
+        <img class="headshot" src="assets/joy-chiepaka-headshot.jpg" alt="Joy Chiepaka" width="1127" height="1395" />
+        <div class="about-text">
+          <p>I'm Joy Chiepaka, a final-year Petroleum Engineering student and a content writer. I'm a Content Writing Intern at StreetBizHub, and I've been freelancing since July 2025, writing articles that are clear and communicate effectively to a specific audience.</p>
+          <p>I research keywords, facts and ideas first, then write clear, scannable articles that answer the questions readers actually searched for.</p>
+          <p>I help brands and companies turn their search questions into articles people trust — and articles that convert. I'm available to start immediately for remote roles and freelance work.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="samples" aria-labelledby="samples-h">
+    <div class="samples-head">
+      <p class="kicker">Portfolio</p>
+      <h2 class="sec" id="samples-h">Here are some samples</h2>
+      <p class="lede">Three pieces, each chosen to show a different strength. Each one opens in Google Docs.</p>
+    </div>
+
+    <article class="sample reveal" id="sample-1">
+      <div class="sample-top">
+        <div class="cover-strip" role="img" aria-label="The five face washes in this article: Disaar Anti-Acne Facial Wash, Face Facts Ceramide Blemish Clarifying Foaming Cleanser, Retin-A 24K Salicylic Acid Facial Cleanser, Face Facts Ceramide Hydrating Gentle Cleanser, and Creighton's Salicylic Acid Foaming Clay Cleanser">
+          <img src="assets/product-disaar.png" alt="" />
+          <img src="assets/product-face-facts-blemish.jpg" alt="" />
+          <img src="assets/product-retin-a.jpg" alt="" />
+          <img src="assets/product-face-facts-hydrating.jpg" alt="" />
+          <img src="assets/product-creightons.png" alt="" />
+        </div>
+        <div class="sample-body">
+          <p class="sample-no">Sample 01 · SEO Article · Beauty &amp; Skincare</p>
+          <h3>Affordable Face Wash for Acne Prone Skin under 10k Naira</h3>
+          <p class="shows">Shows: <em>SEO structure that ranks — keyword-led title, active-ingredient explainers with side-effect warnings, five budget picks with prices and skin types, and a skin-type-first conclusion.</em></p>
+          <p class="excerpt">You don't need to spend over ₦30k on a cleanser your favourite influencer hyped on TikTok to clear your acne. This guide shares five budget-friendly face washes under ₦10k — from a ₦4,500–6,000 anti-acne wash to a ceramide foaming cleanser at ₦6,500–9,500.</p>
+          <ul class="meta"><li>SEO blog article</li><li>5 product picks with price ranges</li><li>3 active ingredients explained</li></ul>
+          <div class="actions">
+            <a class="btn btn-gold" href="https://docs.google.com/document/d/1-wiO9fHtnBeqfwvxRTiChWGGQ2NI4yyjL9qBEoMh-l8/edit" target="_blank" rel="noopener">Read this article on Google Docs ↗</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="sample reveal" id="sample-2">
+      <div class="sample-top">
+        <img src="assets/shopping.png" alt="Woman smiling while shopping online on her phone, surrounded by shopping bags and packages" />
+        <div class="sample-body">
+          <p class="sample-no">Sample 02 · Trust &amp; Research · E-commerce</p>
+          <h3>How to Spot a Fake Online Store Before You Pay</h3>
+          <p class="shows">Shows: <em>Trust content and research — sourced statistics, concrete scam examples, and a practical checklist a shopper can use in seconds.</em></p>
+          <p class="excerpt">You spent the entire night searching for cheap sneakers. The next day an ad pops up: Jumia, 70% off — except the URL isn’t jumia.com, it’s jumja.com. This article walks through the red flags to check before any money leaves your account.</p>
+          <ul class="meta"><li>Explainer / checklist</li><li>GASA, Malwarebytes &amp; FTC sources</li><li>5 red flags</li></ul>
+          <div class="actions">
+            <a class="btn btn-gold" href="https://docs.google.com/document/d/1vc0sUGU8wfydqsvZKY7vzCTr0ULANrFMJGG8TNgASQ8/edit" target="_blank" rel="noopener">Read this article on Google Docs ↗</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="sample reveal" id="sample-3">
+      <div class="sample-top">
+        <img src="assets/photoshoot.png" alt="Photographer photographing a model in a studio with professional lighting" />
+        <div class="sample-body">
+          <p class="sample-no">Sample 03 · How-to · Lifestyle</p>
+          <h3>The Ultimate Photoshoot Checklist</h3>
+          <p class="shows">Shows: <em>Lifestyle how-to writing — a story opening, clear time-based sections, and practical steps a first-timer can actually follow.</em></p>
+          <p class="excerpt">“Ah! I left the second dress at home,” Rebecca exclaims — an hour late, with a fully booked photographer. Photoshoot disasters happen before you reach the studio. This checklist covers the night before, the morning of, and how to work with your photographer on set.</p>
+          <ul class="meta"><li>How-to guide</li><li>Night before · Morning of · On set</li><li>Checklist format</li></ul>
+          <div class="actions">
+            <a class="btn btn-gold" href="https://docs.google.com/document/d/108iRNG12jep7sPKuRl1Am8HN91fFGvaM2ES0P68vUtw/edit" target="_blank" rel="noopener">Read this article on Google Docs ↗</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+</main>
+
+<footer class="reveal">
+  <div class="wrap">
+    <h2 class="footer-h">Let’s work together</h2>
+    <p><strong style="color:var(--black-text)">Joy Chiepaka — Content Writer, Port Harcourt.</strong> Available for remote content writing roles and freelance blog work, and ready to start immediately.</p>
+    <div class="footer-actions">
+      <a class="btn btn-gold" href="mailto:joychiepaka567@gmail.com">Send me an email</a>
+      <a class="footer-link" href="https://www.linkedin.com/in/joy-c-b439252aa" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // Gentle fade-in on scroll — respects reduced-motion, falls back to fully visible
+  var revealEls = document.querySelectorAll('.reveal');
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduceMotion && ('IntersectionObserver' in window)){
+    var revealObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('animate');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.08, rootMargin: '0px 0px -40px 0px'});
+    revealEls.forEach(function(el){ revealObserver.observe(el); });
+  }
+  // Paste-in link handling (in-memory for this viewing session)
+  document.querySelectorAll('[data-apply]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.getAttribute('data-apply');
+      var input = document.getElementById('link-'+n);
+      var open = document.getElementById('open-'+n);
+      var status = document.getElementById('status-'+n);
+      var val = (input.value||'').trim();
+      if(!val){ status.textContent='Paste a link first — e.g. your Google Doc share link.'; input.focus(); return; }
+      if(!/^https?:\/\//i.test(val)){ status.textContent='That doesn’t look like a full link. It should start with https://'; input.focus(); return; }
+      open.href = val;
+      open.classList.add('show');
+      status.textContent='Link added — “Open my linked Doc” now points to your file.';
+    });
+  });
+})();
+</script>
+</body>
+</html>
