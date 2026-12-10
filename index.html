@@ -103,6 +103,9 @@ h2{font-size:clamp(2.1rem,4vw,3.2rem);margin:14px 0 22px;position:relative}
 .project .shows{color:var(--ink)}
 .project .excerpt{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.12rem;line-height:1.5;color:var(--muted)}
 .project img{width:100%;height:210px;object-fit:cover;display:block;border:1px solid var(--hair);margin-bottom:20px}
+.project .cover-strip{display:flex;align-items:flex-end;gap:8px;background:#fff;border:1px solid var(--hair);padding:16px 14px 6px;margin-bottom:20px}
+.project .cover-strip img{flex:1 1 0;min-width:0;width:auto;height:170px;object-fit:contain;background:#fff;padding:0;border:none;margin-bottom:0}
+@media(min-width:760px){.project .cover-strip{gap:14px;padding:20px 20px 8px}.project .cover-strip img{height:250px}}
 .tags{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:18px;line-height:1.8}
 .read{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--lav-deep);padding:8px 0;display:inline-block}
 .read:hover{color:var(--lav-deep)}
@@ -275,6 +278,13 @@ footer a:hover{color:var(--lav-deep)}
     </div>
     <div class="work-grid">
       <article class="project featured">
+        <div class="cover-strip" role="img" aria-label="The five face washes in this article: Disaar Anti-Acne Facial Wash, Face Facts Ceramide Blemish Clarifying Foaming Cleanser, Retin-A 24K Salicylic Acid Facial Cleanser, Face Facts Ceramide Hydrating Gentle Cleanser, and Creighton's Salicylic Acid Foaming Clay Cleanser">
+          <img src="assets/product-disaar.png" alt="" />
+          <img src="assets/product-face-facts-blemish.jpg" alt="" />
+          <img src="assets/product-retin-a.jpg" alt="" />
+          <img src="assets/product-face-facts-hydrating.jpg" alt="" />
+          <img src="assets/product-creightons.png" alt="" />
+        </div>
         <span class="tag">Sample 01 · SEO Article · Beauty &amp; Skincare</span>
         <h3>Affordable Face Wash for Acne Prone Skin under 10k Naira</h3>
         <p class="shows">SEO structure that ranks — keyword-led title, active-ingredient explainers with side-effect warnings, five budget picks with prices and skin types, and a skin-type-first conclusion.</p>
