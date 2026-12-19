@@ -125,6 +125,13 @@ h2{font-size:clamp(2.1rem,4vw,3.2rem);margin:14px 0 22px;position:relative}
 .step h3{font-size:1.55rem;margin-bottom:10px}
 .step p{font-size:.95rem}
 
+/* blog */
+.blog{border-bottom:1px solid var(--line)}
+.blog-card{margin:0 56px 52px;border:1px solid var(--line);background:var(--lav-soft);padding:36px 40px 40px}
+.blog-card .tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;margin-bottom:16px;background:var(--ivory)}
+.blog-card h3{font-size:2rem;margin-bottom:10px;max-width:26ch}
+.blog-card p{max-width:58ch;margin-bottom:22px}
+
 /* contact */
 .contact{display:grid;grid-template-columns:7fr 5fr;border-bottom:1px solid var(--line)}
 .contact-copy{padding:64px 56px}
@@ -164,6 +171,7 @@ footer a:hover{color:var(--lav-deep)}
   .steps{grid-template-columns:1fr}
   .step{border-right:none;border-bottom:1px solid var(--hair);padding:28px 24px}
   .step:last-child{border-bottom:none}
+  .blog-card{margin:0 24px 40px;padding:28px 24px 32px}
   .contact-copy{padding:44px 24px}
   .contact-side{border-left:none;border-top:1px solid var(--line);padding:36px 24px}
   .project .cover-strip{flex-wrap:wrap;gap:10px;padding:14px 12px 6px}
@@ -185,6 +193,7 @@ footer a:hover{color:var(--lav-deep)}
       <a href="#about">About</a>
       <a href="#portfolio">Portfolio</a>
       <a href="#services">Services</a>
+      <a href="/blog/">Blog</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -364,6 +373,25 @@ footer a:hover{color:var(--lav-deep)}
         <p>Proper headings, keywords and a meta description on every post, so it is easy to find on Google.</p>
       </div>
     </div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="blog" id="blog">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Blog</p>
+        <h2>Articles buyers <em>already search for</em></h2>
+      </div>
+      <p>Two articles a week on B2B SaaS, fintech and startups. Clear answers to the questions customers ask before they buy.</p>
+    </div>
+    <article class="blog-card">
+      <span class="tag">Finance · Published on Medium</span>
+      <h3>First International Payment? How to Receive USDT on Solana With Raenest</h3>
+      <p>My published fintech explainer on receiving a stablecoin payment and converting it to naira, written in plain English for beginners.</p>
+      <div class="btn-row">
+        <a class="pill" href="/blog/">Read the blog</a>
+      </div>
+    </article>
   </section>
 
   <!-- CONTACT -->
